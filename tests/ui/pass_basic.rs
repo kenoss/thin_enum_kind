@@ -37,4 +37,13 @@ fn main() {
     set.insert(b.kind());
     set.insert(c.kind());
     assert_eq!(set.len(), 3);
+
+    // From<&Hoge> and From<Hoge>
+    assert_eq!(HogeKind::from(&a), HogeKind::A);
+    assert_eq!(HogeKind::from(&b), HogeKind::B);
+    assert_eq!(HogeKind::from(&c), HogeKind::C);
+    assert_eq!(HogeKind::from(a), HogeKind::A);
+    assert_eq!(HogeKind::from(b), HogeKind::B);
+    let k_into: HogeKind = c.into();
+    assert_eq!(k_into, HogeKind::C);
 }

@@ -34,6 +34,9 @@
 //! //         }
 //! //     }
 //! // }
+//! //
+//! // impl From<&Hoge> for HogeKind { ... }
+//! // impl From<Hoge> for HogeKind { ... }
 //!
 //! let a = Hoge::A;
 //! let b = Hoge::B { field: 42 };
@@ -42,6 +45,8 @@
 //! assert_eq!(a.kind(), HogeKind::A);
 //! assert_eq!(b.kind(), HogeKind::B);
 //! assert_eq!(c.kind(), HogeKind::C);
+//! assert_eq!(HogeKind::from(&a), HogeKind::A);
+//! assert_eq!(HogeKind::from(b), HogeKind::B);
 //! ```
 //!
 //! ## Arguments

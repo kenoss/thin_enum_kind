@@ -30,6 +30,9 @@ enum Hoge {
 //     #[inline]
 //     fn kind(&self) -> HogeKind { ... }
 // }
+//
+// impl From<&Hoge> for HogeKind { ... }
+// impl From<Hoge> for HogeKind { ... }
 ```
 
 See [docs.rs](https://docs.rs/thin_enum_kind).

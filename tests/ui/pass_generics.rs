@@ -21,4 +21,11 @@ fn main() {
     assert_eq!(k1, GenericEnumKind::Ref);
     assert_eq!(k2, GenericEnumKind::Arr);
     assert_eq!(k3, GenericEnumKind::Empty);
+
+    assert_eq!(GenericEnumKind::from(&e1), GenericEnumKind::Ref);
+    assert_eq!(GenericEnumKind::from(&e2), GenericEnumKind::Arr);
+    assert_eq!(GenericEnumKind::from(&e3), GenericEnumKind::Empty);
+    assert_eq!(GenericEnumKind::from(e1), GenericEnumKind::Ref);
+    assert_eq!(GenericEnumKind::from(e2), GenericEnumKind::Arr);
+    assert_eq!(GenericEnumKind::from(e3), GenericEnumKind::Empty);
 }

@@ -23,4 +23,6 @@ fn main() {
     assert_eq!(c.custom_kind(), CustomKind::C);
     assert!(a.custom_kind() < b.custom_kind());
     assert!(b.custom_kind() < c.custom_kind());
+    assert_eq!(CustomKind::from(&a), CustomKind::A);
+    assert_eq!(CustomKind::from(b), CustomKind::B);
 }

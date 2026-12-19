@@ -67,5 +67,19 @@ pub(crate) fn generate(args: DeriveArgs, item_enum: syn::ItemEnum) -> TokenStrea
                 #match_body
             }
         }
+
+        impl #impl_generics ::core::convert::From<&#enum_ident #ty_generics> for #kind_ident #where_clause {
+            #[inline]
+            fn from(value: &#enum_ident #ty_generics) -> Self {
+                value.#fn_ident()
+            }
+        }
+
+        impl #impl_generics ::core::convert::From<#enum_ident #ty_generics> for #kind_ident #where_clause {
+            #[inline]
+            fn from(value: #enum_ident #ty_generics) -> Self {
+                value.#fn_ident()
+            }
+        }
     }
 }

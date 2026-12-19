@@ -139,7 +139,7 @@ dependencies = [
 
 [[package]]
 name = "thin_enum_kind"
-version = "0.0.0"
+version = "0.1.0"
 dependencies = [
  "proc-macro2",
  "quote",

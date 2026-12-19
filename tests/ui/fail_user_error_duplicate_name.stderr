@@ -1,0 +1,5 @@
+error: duplicate `name` argument
+ --> tests/ui/fail_user_error_duplicate_name.rs:1:40
+  |
+1 | #[thin_enum_kind::derive(name = Kind1, name = Kind2)]
+  |                                        ^^^^

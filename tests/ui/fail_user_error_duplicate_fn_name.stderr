@@ -1,0 +1,5 @@
+error: duplicate `fn_name` argument
+ --> tests/ui/fail_user_error_duplicate_fn_name.rs:1:43
+  |
+1 | #[thin_enum_kind::derive(fn_name = kind1, fn_name = kind2)]
+  |                                           ^^^^^^^

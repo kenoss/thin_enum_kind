@@ -2,5 +2,26 @@
 name = "thin_enum_kind"
 version = "0.0.0"
 edition = "2024"
+authors = ["keno (Ken Okada) <keno.ss57@gmail.com>"]
+categories = ["rust-patterns"]
+description = "Derives kind type of enum"
+documentation = "https://docs.rs/thin_enum_kind"
+keywords = ["proc-macro", "enum"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kenoss/thin_enum_kind"
+rust-version = "1.88.0"
+
+[lib]
+proc-macro = true
+
+[[test]]
+name = "tests"
+path = "tests/test.rs"
 
 [dependencies]
+proc-macro2 = "1.0.86"
+quote = "1.0.36"
+syn = { version = "2.0.72", features = ["extra-traits", "full"] }
+
+[dev-dependencies]
+trybuild = "1.0.97"

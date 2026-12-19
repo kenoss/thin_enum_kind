@@ -1,0 +1,8 @@
+error: `#[thin_enum_kind::derive]` can only be applied to an enum
+ --> tests/ui/fail_user_error_not_enum.rs:2:1
+  |
+2 | / struct NotAnEnum {
+3 | |     #[allow(dead_code)]
+4 | |     x: i32,
+5 | | }
+  | |_^

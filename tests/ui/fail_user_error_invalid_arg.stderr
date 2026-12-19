@@ -1,0 +1,5 @@
+error: expected `name`, `fn_name`, or `attr`
+ --> tests/ui/fail_user_error_invalid_arg.rs:1:26
+  |
+1 | #[thin_enum_kind::derive(unknown = Foo)]
+  |                          ^^^^^^^
